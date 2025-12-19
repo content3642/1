@@ -1,0 +1,5 @@
+{
+  "name": "RoleMaster: 1인 1역할 배정기",
+  "description": "학급이나 팀의 구성원들에게 공정하고 효율적으로 역할을 배정해주는 스마트 배정 프로그램입니다. AI를 통한 역할 추천 기능과 투명한 자동 배정 기능을 제공합니다.",
+  "requestFramePermissions": []
+}
